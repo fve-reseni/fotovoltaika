@@ -455,38 +455,40 @@ Nezávazný formulář
 </div>
 
 <div class="full">
-<label>Přibližná roční spotřeba elektřiny</label>
+<label>Přibližná roční spotřeba elektřiny *</label>
 
 <p style="color:#cbd5e1; margin-top:10px;">
-Součet vysokého a nízkého tarifu podle posledního ročního vyúčtování (VT + NT).
+Přibližný údaj podle posledního ročního vyúčtování. Pokud jej neznáte, zvolte možnost „Neznám spotřebu“.
 </p>
 
 <div class="checkbox-grid">
 
-<label><input type="radio" name="Spotreba" value="do 3 000 kWh"> do 3 000 kWh</label>
+<label>
+<input type="radio" name="Spotreba" value="Do 5 000 kWh" required>
+Do 5 000 kWh
+</label>
 
-<label><input type="radio" name="Spotreba" value="3 000 až 4 000 kWh"> 3 000 až 4 000 kWh</label>
+<label>
+<input type="radio" name="Spotreba" value="5 000 až 7 000 kWh">
+5 000 až 7 000 kWh
+</label>
 
-<label><input type="radio" name="Spotreba" value="4 000 až 5 000 kWh"> 4 000 až 5 000 kWh</label>
+<label>
+<input type="radio" name="Spotreba" value="7 000 až 10 000 kWh">
+7 000 až 10 000 kWh
+</label>
 
-<label><input type="radio" name="Spotreba" value="5 000 až 6 000 kWh"> 5 000 až 6 000 kWh</label>
+<label>
+<input type="radio" name="Spotreba" value="Nad 10 000 kWh">
+Nad 10 000 kWh
+</label>
 
-<label><input type="radio" name="Spotreba" value="6 000 až 7 000 kWh"> 6 000 až 7 000 kWh</label>
-
-<label><input type="radio" name="Spotreba" value="7 000 až 8 000 kWh"> 7 000 až 8 000 kWh</label>
-
-<label><input type="radio" name="Spotreba" value="8 000 až 9 000 kWh"> 8 000 až 9 000 kWh</label>
-
-<label><input type="radio" name="Spotreba" value="9 000 až 10 000 kWh"> 9 000 až 10 000 kWh</label>
-
-<label><input type="radio" name="Spotreba" value="10 000 až 11 000 kWh"> 10 000 až 11 000 kWh</label>
-
-<label><input type="radio" name="Spotreba" value="11 000 až 12 000 kWh"> 11 000 až 12 000 kWh</label>
-
-<label><input type="radio" name="Spotreba" value="více než 12 000 kWh"> více než 12 000 kWh</label>
+<label>
+<input type="radio" name="Spotreba" value="Neznám spotřebu">
+Neznám spotřebu
+</label>
 
 </div>
-
 </div>
 
 </div>
@@ -612,8 +614,8 @@ const result = await response.json();
 
 if(result.success){
 
-window.location.href = "dekujeme.html";
-
+window.location.href =
+"https://fve-reseni.github.io/fotovoltaika/dekujeme.html";
 
 }else{
 
